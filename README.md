@@ -170,7 +170,7 @@ job_description.docx
 
 redrob_signals_doc.docx
 
-SoloBoost.csv                 Final submission
+SoloBoost.xlsx                 Final submission
 ```
 
 The original `candidates.jsonl` dataset is intentionally excluded from this repository because it is provided by the competition organizers and is approximately 465 MB.
@@ -185,7 +185,7 @@ The original `candidates.jsonl` dataset is intentionally excluded from this repo
 5. Validate the output using:
 
 ```bash
-python validate_submission.py SoloBoost.csv
+python validate_submission.py SoloBoost.xlsx
 ```
 
 ## Technologies
