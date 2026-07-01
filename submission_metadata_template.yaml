@@ -7,16 +7,16 @@
 # ============================================================================
 # Team identity
 # ============================================================================
-team_name: "your-team-name-here"  # Used in leaderboard and announcements
+team_name: "SoloBoost"  # Used in leaderboard and announcements
 
 primary_contact:
-  name: "Full Name"
-  email: "primary@example.com"   # Used for all organizer communication
-  phone: "+91-XXXXXXXXXX"        # Used for top-50 / top-10 outreach
+  name: "AARUSHI GHOSH"
+  email: "aarushi18096@gmail.com"   # Used for all organizer communication
+  phone: "+91-7477503360"        # Used for top-50 / top-10 outreach
 
 team_members:
-  - name: "Member 1 Full Name"
-    email: "member1@example.com"
+  - name: "AARUSHI GHOSH"
+    email: "aarushi18096@gmail.com"
     role: "ML Engineer"          # Optional, e.g. "Team Lead", "Backend", "Data"
   - name: "Member 2 Full Name"
     email: "member2@example.com"
@@ -26,11 +26,11 @@ team_members:
 # ============================================================================
 # Code and reproducibility
 # ============================================================================
-github_repo: "https://github.com/YOUR_USERNAME/YOUR_REPO"
+github_repo: "https://github.com/aarushi0618/india-runs-intelligent-candidate-discovery.git"
 # Required. Must be reachable. Private repos OK if you can grant organizer
 # access at Stage 3 (the email to add will be communicated then).
 
-sandbox_link: "https://huggingface.co/spaces/YOUR_USERNAME/redrob-ranker"
+sandbox_link: "https://drive.google.com/file/d/16y9ogGMXg_wmpfpfcfb8RrYQGVdTT13O/view?usp=sharing"
 # Required. A working hosted environment where the ranker can be run on a small
 # candidate sample. See Section 10.5 of submission_spec.md for acceptable
 # platforms (HuggingFace Spaces, Streamlit Cloud, Replit, Colab, Docker, Binder).
@@ -43,11 +43,11 @@ reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submi
 # Compute environment
 # ============================================================================
 compute:
-  platform: "MacBook Pro M2"                    # Or: "AWS EC2 c5.4xlarge", "Local Linux box", etc.
+  platform: "Windows Laptop"                    # Or: "AWS EC2 c5.4xlarge", "Local Linux box", etc.
   cpu_cores: 8                                  # Number of CPU cores used
-  ram_gb: 16                                    # Available RAM in GB
-  python_version: "3.11.4"                      # python --version
-  os: "macOS 14.2"                              # Or "Ubuntu 22.04 LTS", etc.
+  ram_gb: 16.0                                    # Available RAM in GB
+  python_version: "3.10.11"                      # python --version
+  os: "Windows 11"                              # Or "Ubuntu 22.04 LTS", etc.
   uses_gpu_for_inference: false                 # Must be false — see compute constraints
   has_network_during_ranking: false             # Must be false — no API calls during ranking
   pre_computation_required: false               # true if you pre-compute embeddings or train models offline
@@ -60,30 +60,25 @@ compute:
 # may verify these declarations against your code; declarations that contradict
 # your code or your interview are flagged.
 ai_tools_used:
-  - "Claude"        # e.g. for architecture discussion, code review
-  - "GitHub Copilot"  # e.g. for autocomplete
+  -  "ChatGPT"        # e.g. for architecture discussion, code review
+  
   # Other options: "ChatGPT", "Cursor", "Gemini", "Codeium", "Other", "None"
 
 ai_usage_summary: |
   Briefly describe how AI tools were used. Examples:
-  - "Used Claude for code review and architectural discussion. Used Copilot for autocomplete.
-     No candidate data was fed to any LLM."
-  - "Used ChatGPT to debug Python issues and Cursor for refactoring."
-  - "No AI tools used."
+  - "ChatGPT was used for brainstorming feature engineering ideas, debugging Python code, reviewing implementation details, refining documentation, and improving the presentation. 
+  The ranking methodology, feature engineering pipeline, scoring logic, validation checks, and final solution were designed, implemented, tested, and verified manually.
 
 # ============================================================================
 # Approach summary (optional but recommended)
 # ============================================================================
 methodology_summary: |
-  ≤200 word summary of your approach. Strongly recommended.
-
-  Example:
-  "Rule-based ranker with explicit reasoning capture. Five scoring components
-  (skills, title+career, experience years, location, education) combined with
-  a multiplicative behavioral-signal modifier. The title component is the
-  decisive signal against keyword-stuffer traps; an endorsement-and-duration
-  trust multiplier on skills catches lazy keyword stuffing. Runtime is ~10
-  seconds for 50K candidates on CPU."
+  SoloBoost is an explainable feature-engineered candidate ranking system for large-scale AI talent discovery. 
+  The pipeline extracts structured information from candidate profiles, career history, technical skills, education, certifications, assessments, and behavioral signals to generate domain-specific technical scores.
+   Candidates are evaluated across Retrieval, Ranking, Embeddings, Vector Databases, Python, LLMs, Evaluation, and Production Engineering. 
+   Career consistency, timeline validation, profile–skill alignment, keyword stuffing detection, and credibility checks reduce the impact of inflated or inconsistent profiles. 
+   A weighted evidence-fusion strategy combines technical competency, career relevance, engagement signals, and candidate quality indicators to produce a deterministic final ranking.
+  The pipeline generates a reproducible Top-100 shortlist together with explainable reasoning for every shortlisted candidate while satisfying the competition's CPU-only runtime constraints.
 
 # ============================================================================
 # Declarations
